@@ -134,9 +134,3 @@ Resultado: `relatorio.inline.html` com:
 - Caminhos de mídia devem ser relativos ao diretório do arquivo Markdown.  
 - Não converte arquivos `.md` com sintaxes não suportadas pelo `markdown` padrão.
 
----
-
-## 📜 Licença
-
-Este projeto é distribuído sob a licença **MIT**.  
-Sinta-se livre para usar, modificar e compartilhar.
